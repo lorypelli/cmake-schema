@@ -1,0 +1,24 @@
+{
+    "name": "cmake-schema",
+    "version": "1.0.0",
+    "description": "Unofficial copy of the latest CMakePresets.json schema published by CMake",
+    "keywords": [
+        "cmake",
+        "cmake-presets",
+        "json-schema",
+        "cmakepresets",
+        "schema"
+    ],
+    "license": "BSD-3-Clause",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/lorypelli/cmake-schema.git"
+    },
+    "packageManager": "pnpm@12.30.0",
+    "files": [
+        "schema.json"
+    ],
+    "scripts": {
+        "prepack": "curl -sfL https://cmake.org/cmake/help/latest/_downloads/3e2d73bff478d88a7de0de736ba5e361/schema.json -o schema.json"
+    }
+}
