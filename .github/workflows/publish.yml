@@ -17,7 +17,7 @@ jobs:
       - uses: pnpm/action-setup@v6
       - run: pnpm run prepack
       - run: |
-          git diff --quiet schema.json && [ "$GITHUB_EVENT_NAME" = schedule ] && exit
+          git diff --quiet schema.json && exit
           pnpm version minor --no-git-tag-version --no-git-checks
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
