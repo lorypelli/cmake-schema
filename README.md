@@ -10,7 +10,7 @@ pnpm add -D cmake-schema
 
 ```json
 {
-    "$schema": "./node_modules/cmake-schema/schema.json",
+    "$schema": "node_modules/cmake-schema/schema.json",
     "version": 8
 }
 ```
