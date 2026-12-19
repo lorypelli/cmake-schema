@@ -11,8 +11,7 @@
     ],
     "license": "BSD-3-Clause",
     "repository": {
-        "type": "git",
-        "url": "git+https://github.com/lorypelli/cmake-schema.git"
+        "url": "https://github.com/lorypelli/cmake-schema"
     },
     "packageManager": "pnpm@12.30.0",
     "files": [
