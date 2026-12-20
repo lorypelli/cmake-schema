@@ -1,6 +1,6 @@
 {
     "name": "cmake-schema",
-    "version": "2026.12.19",
+    "version": "2026.12.20",
     "description": "Unofficial copy of the latest CMakePresets.json schema published by CMake",
     "keywords": [
         "cmake",
